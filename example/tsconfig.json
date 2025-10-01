@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-hero-transitions": ["../src/index"],
+      "expo-hero-transitions/*": ["../src/*"]
+    }
+  }
+}
